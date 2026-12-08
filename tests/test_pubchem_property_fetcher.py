@@ -59,7 +59,7 @@ async def test_fetch_synonyms_bulk(client: PubChemClient) -> None:
     assert cid_to_syns == {
         6334: ["PROPANE", "Dimethylmethane", "Propyl hydride"],
         702: ["ethanol", "ethyl alcohol", "alcohol"],
-        3672: ["ibuprofen", "IBUPROFEN, (+-)-", "Brufen"],
+        3672: ["ibuprofen", "IBUPROFEN, (+-)-", "Advil"],
     }
 
 
